@@ -26,12 +26,12 @@
   <a href="https://linkedin.com/in/taha-shabaan" target="blank">
     <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin"/>
   </a>
-  <a href="mailto:contact@ahmadalasiri.info" target="blank">
+  <a href="mailto:tahashabaan48@gmail.com" target="blank">
     <img src="https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://ahmadalasiri.info" target="blank">
+  <!-- <a href="https://ahmadalasiri.info" target="blank">
     <img src="https://img.shields.io/badge/Website-%23000000.svg?style=for-the-badge&logo=About.me&logoColor=white" alt="Website"/>
-  </a>
+  </a> -->
 </p>
 
 <br>
@@ -126,7 +126,7 @@
 <br>
 <h2 align="center">�🔥 GitHub Stats 🔥</h2>
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ahmadalasiri&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=taha-shabaan&theme=tokyonight)
 ![](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=ahmadalasiri&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=ahmadalasiri&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=ahmadalasiri&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact&&hide=html,ejs,css,dockerfile)
