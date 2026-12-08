@@ -4,7 +4,7 @@
 
 - 🎯 Backend-focused Software Engineer with hands-on experience designing and delivering **scalable, high-performance systems** using **Go**, **Node.js**, and **React**
 
-- 👨‍🎓 **Bachelor's Degree in Computer Science** from Helwan University, Cairo, Egypt
+- 👨‍🎓 **Bachelor's Degree in Computer Science** from Beni Suef University, Cairo, Egypt
 
 - 🌟 Skilled in **API design**, **microservices**, and **distributed architectures**, with a strong focus on reliability, clean code, and system performance
 
