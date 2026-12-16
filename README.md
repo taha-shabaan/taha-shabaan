@@ -38,6 +38,16 @@
 <h2 align="center">🛠 Technologies and Tools 🛠</h2>
 <br>
 <!-- https://simpleicons.org/ -->
+<span><img src="https://img.shields.io/badge/Python-282C34?logo=python&logoColor=3776AB" alt="Python logo" title="Python" height="25" /></span>
+&nbsp;
+<span><img src="https://img.shields.io/badge/Flask-282C34?logo=flask&logoColor=FFFFFF" alt="Flask logo" title="Flask" height="25" /></span>
+&nbsp;
+<span><img src="https://img.shields.io/badge/Django-282C34?logo=django&logoColor=092E20" alt="Django logo" title="Django" height="25" /></span>
+&nbsp;
+<span><img src="https://img.shields.io/badge/LangChain-282C34?logo=langchain&logoColor=1C3C3C" alt="LangChain logo" title="LangChain" height="25" /></span>
+&nbsp;
+<span><img src="https://img.shields.io/badge/Google_Gemini-282C34?logo=googlegemini&logoColor=8E75B2" alt="Google Gemini logo" title="Google Gemini" height="25" /></span>
+&nbsp;
 <span><img src="https://img.shields.io/badge/JavaScript-282C34?logo=javascript&logoColor=F7DF1E" alt="JavaScript logo" title="JavaScript" height="25" /></span>
 &nbsp;
 <span><img src="https://img.shields.io/badge/TypeScript-282C34?logo=typescript&logoColor=3178C6" alt="TypeScript logo" title="TypeScript" height="25" /></span>
@@ -124,12 +134,25 @@
 </div> -->
 
 <br>
+<h2 align="center">🤖 Featured AI Engineering Portfolio & Certification 🚀</h2>
+<br>
+
+<div align="center">
+
+| Project / Credential | Highlights | Tech Stack | Link |
+| --- | --- | --- | --- |
+| 🧠 **Full-Stack AI Engineering Portfolio** | Flask AI Chat App (instant AJAX + tool calling), Django Multimodal Vision/Voice Assistant, SQLite/PostgreSQL Agent Memory, RAG System, & Local Coding Agent | Python, Flask, Django, LangChain, LangGraph, PostgreSQL, Gemini | [View Repo](https://github.com/taha-shabaan/generative-ai-engineer-course) |
+| 🎓 **Generative AI Engineer Bootcamp (Udemy)** | Certified in building production AI agents, memory systems, and RAG pipelines in Python (`UC-3413df97-17a8-4eb9-8875-dfb2310eef8f`) | Python, LangChain, AI Agents, RAG | [Verify Certificate](https://ude.my/UC-3413df97-17a8-4eb9-8875-dfb2310eef8f) |
+
+</div>
+
+<br>
 <h2 align="center">�🔥 GitHub Stats 🔥</h2>
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=taha-shabaan&theme=tokyonight)
-![](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=ahmadalasiri&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=ahmadalasiri&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=ahmadalasiri&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact&&hide=html,ejs,css,dockerfile)
+![](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=taha-shabaan&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=taha-shabaan&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=taha-shabaan&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact&&hide=html,ejs,css,dockerfile)
 
 ### ✍️ Random Dev Quote
 
